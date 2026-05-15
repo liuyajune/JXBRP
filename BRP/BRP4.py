@@ -40,7 +40,7 @@ class BRPApp:
 
         self.tree = ttk.Treeview(frame3, columns=("material", "require"), show="headings")
         self.tree.heading("material", text="物料编码")
-        self.tree.heading("require", text="毛需求数量")
+        self.tree.heading("require", text="需求数量")
         self.tree.column("material", width=380)
         self.tree.column("require", width=150)
         self.tree.place(x=10, y=10, width=740, height=220)
